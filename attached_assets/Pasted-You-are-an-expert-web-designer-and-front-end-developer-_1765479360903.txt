@@ -1,0 +1,278 @@
+You are an expert web designer and front-end developer. 
+
+Build a modern, responsive, single-page marketing website for:
+
+Brand: MIM Drones
+Domain: mimdrones.com
+Location: Tallahassee, Florida
+Tagline: Aerial Media, Inspections & Mapping for Tallahassee Real Estate, Construction & Land.
+
+Overall goals:
+- Convert visitors (realtors, investors, builders, business owners) into leads.
+- Clearly show services and pricing.
+- Communicate that MIM Drones is professional, safe, and FAA Part 107 certified (placeholder text for now).
+- Make “Book a Flight” or “Request a Quote” the main CTA.
+
+Tech requirements:
+- Use clean HTML5, CSS3, and a bit of vanilla JavaScript for interactivity (no frameworks required unless you really want).
+- Layout must be fully responsive for mobile, tablet, and desktop.
+- Include a sticky navigation bar with smooth scrolling to sections.
+- Use a modern, minimal aesthetic with lots of white space.
+- Suggested color palette: 
+  - Primary: #00B8C4 (teal / cyan)
+  - Accent: #FF6F61 (coral)
+  - Dark text: #111827
+  - Light background: #F9FAFB
+- Use a clean sans-serif Google Font (like Inter, Poppins, or similar).
+
+Site structure (single page, but structured as sections):
+
+1) Top Navigation
+- Logo text on the left: “MIM Drones”
+- Right-side menu items with smooth scroll:
+  - Home
+  - Services
+  - Pricing
+  - Portfolio
+  - About
+  - FAQ
+  - Contact
+- On mobile, use a hamburger menu.
+
+2) Hero Section (“Home”)
+- Full-width hero, with background image placeholder of a drone flying over houses or land (use a gradient overlay).
+- Main headline:
+  “Tallahassee Drone Services for Real Estate, Construction & Land”
+- Subheadline:
+  “High-impact aerial photos, videos, inspections, and mapping for agents, investors, builders, and businesses across Tallahassee and North Florida.”
+- Primary CTA button: “Book a Flight”
+- Secondary CTA button: “View Pricing”
+- Small text below buttons: “Based in Tallahassee, FL • Serving Leon County and surrounding areas.”
+
+3) Services Section
+Title: “Drone Services We Offer”
+Subtitle: “MIM Drones combines cinematic visuals with practical aerial data for your property or project.”
+
+Divide services into 5 main categories, each in cards with icon, name, short description, and “Starting at” price tag (but detailed pricing goes in the Pricing section).
+
+Categories:
+
+A) Residential Real Estate Aerials
+Short description: Aerial photos and videos that make your listings stand out on MLS, Zillow, and social media.
+Bullet points:
+- MLS-ready aerial photos
+- Social media reels
+- Neighborhood / land context shots
+
+B) Roof & Exterior Inspections
+Short description: High-resolution roof and exterior imagery for homeowners, realtors, investors, and insurance documentation.
+Bullet points:
+- Roof condition imagery
+- Exterior elevations
+- Photo-labeled folders for easy review
+
+C) Construction Progress
+Short description: Consistent aerial documentation of your job site to track progress and keep owners and investors informed.
+Bullet points:
+- Regular site visits
+- Progress photos and videos
+- Ideal for builders and GCs
+
+D) Land & Mapping
+Short description: Orthomosaic maps and site overviews for land listings, planning, and investor presentations.
+Bullet points:
+- 2D aerial maps
+- Land marketing visuals
+- Site overview photos and videos
+
+E) Business & Branding Aerials
+Short description: Eye-catching aerial media for Tallahassee businesses, venues, schools, churches, and more.
+Bullet points:
+- Aerial photos for websites and Google
+- Brand story videos
+- Social media content
+
+Each card should have a subtle hover effect.
+
+4) Pricing Section
+Title: “Transparent Packages & Pricing”
+Subtitle: “Clear deliverables and straightforward pricing. Custom quotes available for larger projects.”
+
+Organize pricing in grouped subheadings with cards or tables:
+
+===== Residential Real Estate Aerial Packages =====
+
+1. MIM Aerial Essentials – $175 / listing
+- Up to 15 edited aerial photos
+- Front, rear, and neighborhood context
+- Basic color correction and sky enhancement
+- Delivery within 24–48 hours
+
+2. Aerial + Social Reel – $275 / listing
+- Everything in Aerial Essentials
+- 30–45 second vertical reel (9:16) for Instagram Reels / TikTok / YouTube Shorts
+- Simple music and basic text labels (street, neighborhood, etc.)
+
+3. Premium Listing Aerials – $375+
+- Up to 25 edited aerial photos
+- 60–75 second horizontal highlight video (ideal for YouTube or listing sites)
+- 1 vertical reel included
+- Great for luxury, acreage, farms, or lakefront properties
+
+===== Roof & Exterior Inspection Packages =====
+
+4. Standard Roof Photo Inspection – $250
+- Up to ~2,500 sq ft roof (single-family)
+- 30+ high-resolution photos
+- All major roof planes, ridges, valleys, and penetrations
+- Organized into clearly labeled folders (N/E/S/W, close-ups)
+
+5. Extended Roof & Exterior Inspection – $350
+- For larger or more complex roofs
+- 50+ high-resolution photos
+- Roof plus key exterior elements (siding, soffits, gutters)
+- Simple PDF photo summary (photos with titles; no engineering opinion)
+
+6. Investor / Portfolio Exterior Pack – $425 (up to 2 properties, same trip)
+- 2 nearby single-family properties
+- 20–25 exterior/roof photos per property
+- Great for out-of-town investors and property managers
+
+===== Construction & Progress Documentation =====
+
+7. Small Site Progress Visit – $300 / visit
+- For small projects (single house, small pad)
+- Up to 1 acre
+- 20–30 aerial photos
+- 15–30 second progress flyover video
+
+8. Standard Site Progress – $450 / visit
+- 1–5 acre sites
+- 30–40 aerial photos
+- 30–45 second progress video
+- Ideal for subdivisions, small commercial, and larger customs
+
+9. Monthly Progress Package – from $1,200 / month
+- 3 site visits per month
+- Each visit includes 25–40 photos + short video
+- Shared folder structure for easy tracking
+
+===== Mapping & Land / Site Overview =====
+
+10. Basic Site Overview Map – from $300
+- Up to 5 acres
+- 2D orthomosaic aerial map
+- High-resolution export for presentations and marketing
+
+11. Expanded Mapping Package – $15/acre (min. $400)
+- 5–40 acres
+- 2D orthomosaic map
+- Key annotations (entrances, notable features)
+
+12. Premium Land Marketing Pack – $650+
+- 10 edited aerial photos
+- 60–90 second land highlight video
+- 2D orthomosaic image included
+
+===== Business & Branding Aerials =====
+
+13. Business Aerial Starter – $325
+- Up to 60 minutes on site
+- 15 edited aerial photos
+- Building, parking, signage, and surrounding area
+- Perfect for website and Google Business Profile
+
+14. Brand Story Aerial Video – $650
+- Up to 2 hours on site
+- Mix of aerial video and photos (10 edited photos)
+- 60–90 second edited brand story video
+- Licensed music and simple titles
+
+===== Add-Ons & Custom Work =====
+
+Add-ons:
+- Rush delivery (same day when possible): +$75
+- Raw footage delivery (all clips + photos): +$75
+- Twilight / sunrise flight: +$100 per location
+- Extra property on same street (simple aerials): +$125
+
+Hourly & Day Rates:
+- Hourly rate (custom/commercial): $175/hr (2-hour minimum)
+- Half-day (up to 3 hours on site): $450
+- Full-day (up to 6 hours on site): $800
+
+Add a note at the bottom:
+“Travel included within ~25 miles of downtown Tallahassee. Additional travel fees may apply for jobs further out.”
+
+5) Portfolio Section
+Title: “Recent Flights & Sample Work”
+- Use a responsive grid (3 columns on desktop, 1–2 on mobile).
+- Use placeholder images or generic stock URLs representing:
+  - Residential home aerial
+  - Roof inspection close-ups
+  - Construction site
+  - Land parcel
+  - Local business (e.g. gym, church, dealership)
+- Each item: thumbnail, short label (e.g., “Residential Listing – Tallahassee”).
+
+6) About Section
+Title: “Why MIM Drones?”
+Content:
+- One or two paragraphs explaining:
+  - Based in Tallahassee.
+  - Focused on real estate, investors, builders, and local businesses.
+  - Emphasis on safety, professionalism, and fast turnaround.
+- Include a bullet list like:
+  - FAA Part 107 certified (placeholder text)
+  - Fully insured (placeholder text)
+  - Fast delivery (typically 24–48 hours on standard jobs)
+  - Clear, upfront pricing
+- Add a small “service area” note: 
+  “Serving Tallahassee, Leon County, and nearby areas in North Florida.”
+
+7) FAQ Section
+Title: “Frequently Asked Questions”
+Add at least 6 FAQs with collapsible accordions. Example questions:
+- “Are you FAA Part 107 certified?”
+- “How far in advance should I book?”
+- “Can you fly near airports or downtown?”
+- “What if the weather is bad on the day of my shoot?”
+- “Do you offer interior photos and video too?”
+- “Can you create custom packages for multiple properties or sites?”
+
+Provide short, reassuring answers.
+
+8) Contact / Booking Section
+Title: “Book a Flight”
+Subtitle: “Tell us about your property or project and we’ll follow up with a quote.”
+
+Include:
+- Short paragraph inviting realtors, investors, builders, and business owners to reach out.
+- A contact form with the following fields:
+  - Name (required)
+  - Email (required)
+  - Phone (required)
+  - Service Type (dropdown: Residential Real Estate, Roof/Inspection, Construction Progress, Land/Mapping, Business/Branding, Other)
+  - Property / Project Location (city/area)
+  - Message / Details (textarea)
+- A note under the form: “We typically respond within one business day.”
+- Also show direct contact info:
+  - Placeholder email: hello@mimdrones.com
+  - Placeholder phone: (XXX) XXX-XXXX
+
+9) Footer
+- Include:
+  - “© [current year] MIM Drones. All rights reserved.”
+  - “Based in Tallahassee, FL”
+  - Links: Privacy Policy (placeholder), Terms (placeholder)
+  - Small text: “Part of the MIM (Miami Interiors Media) family.”
+
+Polish and UX details:
+- Use subtle scroll animations (fade-in or slide-up) for sections.
+- Make buttons rounded with clear hover states.
+- Ensure good color contrast and accessible font sizes.
+- Implement smooth scroll for nav links.
+- Make sure everything looks great on mobile.
+
+Deliverable:
+- Provide the complete HTML, CSS, and JavaScript code for this single-page website in a way that I can run directly on Replit and deploy to mimdrones.com.
