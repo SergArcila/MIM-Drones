@@ -1,5 +1,7 @@
 import { motion } from "framer-motion";
-import { Camera, Search, HardHat, Map } from "lucide-react";
+import { Link } from "wouter";
+import { Camera, Search, HardHat, Map, ArrowRight } from "lucide-react";
+import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 
 const highlightedServices = [
@@ -72,6 +74,14 @@ export default function Services() {
               </Card>
             </motion.div>
           ))}
+        </div>
+
+        <div className="mt-12 text-center">
+          <Link href="/services">
+            <Button size="lg" className="rounded-full px-8 py-6 text-lg shadow-lg hover:shadow-primary/20 hover:-translate-y-1 transition-all duration-300">
+              Our Services <ArrowRight className="ml-2 h-5 w-5" />
+            </Button>
+          </Link>
         </div>
       </div>
     </section>
