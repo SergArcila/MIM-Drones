@@ -20,8 +20,8 @@ export default function Navbar() {
   const handleNavClick = (id: string, path: string) => {
     setIsMobileMenuOpen(false);
     
-    if (path === "/services") {
-      setLocation("/services");
+    if (path === "/services" || path === "/blog" || path === "/contact") {
+      setLocation(path);
       window.scrollTo(0, 0);
       return;
     }
@@ -29,7 +29,6 @@ export default function Navbar() {
     if (path === "/") {
       if (location !== "/") {
         setLocation("/");
-        // Allow time for navigation before scrolling
         setTimeout(() => {
           const element = document.getElementById(id);
           if (element) {
@@ -59,10 +58,9 @@ export default function Navbar() {
     { name: "Home", id: "home", path: "/" },
     { name: "About", id: "about", path: "/" },
     { name: "Services", id: "services", path: "/services" },
-    { name: "Industries", id: "industries", path: "/" },
     { name: "Our Work", id: "portfolio", path: "/" },
-    { name: "Gear", id: "certifications", path: "/" },
-    { name: "Testimonials", id: "testimonials", path: "/" },
+    { name: "Blog", id: "blog", path: "/blog" },
+    { name: "Contact", id: "contact", path: "/contact" },
   ];
 
   // Determine text color based on page and scroll state

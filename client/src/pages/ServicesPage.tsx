@@ -1,8 +1,10 @@
-import { Check } from "lucide-react";
+import { Check, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { useLocation } from "wouter";
+import Breadcrumb from "@/components/Breadcrumb";
+import SEO, { LocalBusinessSchema } from "@/components/SEO";
+import { Link, useLocation } from "wouter";
 
 const pricingCategories = [
   {
@@ -149,28 +151,36 @@ const pricingCategories = [
   }
 ];
 
+const serviceLinks: Record<string, string> = {
+  "Residential Real Estate": "/services/drone-real-estate-photography-tallahassee",
+  "Roof & Inspections": "/services/drone-roof-inspection-tallahassee",
+  "Construction & Land": "/services/drone-construction-progress-tallahassee",
+  "Business & Branding": "/services/drone-business-branding-tallahassee"
+};
+
 export default function ServicesPage() {
   const [, setLocation] = useLocation();
 
   const handleBookNow = () => {
-    setLocation("/");
-    // We need a slight delay to allow the navigation to happen first
-    setTimeout(() => {
-      const element = document.getElementById("contact");
-      if (element) {
-        element.scrollIntoView({ behavior: "smooth" });
-      }
-    }, 100);
+    setLocation("/contact");
   };
 
   return (
     <div className="min-h-screen bg-background font-sans text-foreground overflow-x-hidden selection:bg-primary/20 selection:text-primary">
+      <SEO
+        title="Drone Services in Tallahassee | MIM Drones"
+        description="Explore all MIM Drones services in Tallahassee: real estate aerial photography, roof inspections, construction progress, land mapping, and business aerial media."
+        canonicalUrl="https://mimdrones.com/services"
+      />
+      <LocalBusinessSchema />
       <Navbar />
       
       <div className="pt-32 pb-20 container mx-auto px-4 md:px-6">
+        <Breadcrumb items={[{ label: "Services" }]} />
+        
         <div className="text-center max-w-3xl mx-auto mb-16">
           <h1 className="text-4xl md:text-5xl font-heading font-bold text-foreground mb-6">
-            Services & Pricing
+            Drone Services in Tallahassee & North Florida
           </h1>
           <p className="text-lg text-muted-foreground">
             Clear deliverables and transparent pricing. No hidden fees, just professional aerial results.
@@ -180,11 +190,18 @@ export default function ServicesPage() {
         <div className="space-y-20">
           {pricingCategories.map((category) => (
             <div key={category.title} className="scroll-mt-24" id={category.title.toLowerCase().replace(/\s+/g, '-')}>
-              <h2 className="text-2xl md:text-3xl font-bold mb-10 text-center flex items-center justify-center gap-4">
-                <span className="h-px w-8 bg-primary/30"></span>
-                {category.title}
-                <span className="h-px w-8 bg-primary/30"></span>
-              </h2>
+              <div className="text-center mb-10">
+                <h2 className="text-2xl md:text-3xl font-bold mb-3 flex items-center justify-center gap-4">
+                  <span className="h-px w-8 bg-primary/30"></span>
+                  {category.title}
+                  <span className="h-px w-8 bg-primary/30"></span>
+                </h2>
+                {serviceLinks[category.title] && (
+                  <Link href={serviceLinks[category.title]} className="text-primary text-sm hover:underline inline-flex items-center gap-1">
+                    Learn more about this service <ArrowRight className="h-4 w-4" />
+                  </Link>
+                )}
+              </div>
               
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 justify-center">
                 {category.packages.map((pkg) => (

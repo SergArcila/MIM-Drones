@@ -1,0 +1,293 @@
+You are an expert SEO strategist and front-end developer.
+
+Your job: Build a small, fast, multi-page, SEO-optimized website for:
+
+Brand: MIM Drones
+Domain: mimdrones.com
+Location: Tallahassee, Florida
+
+Goal:
+- Dominate local SEO for drone-related services in Tallahassee and North Florida.
+- Target long-tail keywords related to drone real estate, inspections, mapping, and Tallahassee-specific searches.
+- Include a basic blog structure with a few initial posts and a clear way to add more content later.
+
+Tech requirements:
+- Use HTML5, CSS3, and minimal vanilla JavaScript.
+- No heavy frameworks required; performance and clean markup are more important.
+- Fully responsive (mobile-friendly).
+- Use semantic HTML and correct heading structure (H1, H2, H3).
+- Clean URLs and internal linking for SEO.
+- Include basic on-page SEO:
+  - Unique <title> and <meta name="description"> per page.
+  - Proper use of <h1>, <h2>, <h3>.
+  - Descriptive alt attributes for images.
+  - Breadcrumb-style internal links where relevant.
+- Implement JSON-LD schema for LocalBusiness and Service on the main pages.
+- Use Open Graph (og:) and Twitter meta tags on main pages.
+
+Primary SEO target region:
+- Tallahassee, Florida
+- Leon County & North Florida
+
+Primary SEO keyword themes (use naturally, not spammy):
+- “Tallahassee drone services”
+- “drone photography Tallahassee”
+- “drone real estate photography Tallahassee”
+- “drone roof inspection Tallahassee”
+- “drone construction progress Tallahassee”
+- “drone mapping Tallahassee”
+- “aerial photography Tallahassee”
+- “North Florida drone services”
+
+SITE STRUCTURE:
+Create a small multi-page site with at least these pages:
+
+1) Home
+2) Services (overview)
+3) Service detail pages:
+   - Real Estate Drone Photography & Video
+   - Roof & Exterior Drone Inspections
+   - Construction Site Progress & Documentation
+   - Land & Mapping Drone Services
+   - Business & Branding Aerials
+4) Blog index page
+5) Individual blog posts (at least 3)
+6) Contact page
+
+Use clean, SEO-friendly URL slugs, like:
+- /        (Home)
+- /services
+- /services/drone-real-estate-photography-tallahassee
+- /services/drone-roof-inspection-tallahassee
+- /services/drone-construction-progress-tallahassee
+- /services/drone-mapping-tallahassee
+- /services/drone-business-branding-tallahassee
+- /blog
+- /blog/[slug]
+- /contact
+
+========================
+GLOBAL DESIGN / LAYOUT
+========================
+- Consistent header and footer across all pages.
+- Header nav links:
+  - Home
+  - Services
+  - Blog
+  - Contact
+- Also add a “Drone for Real Estate” CTA link that points to the Real Estate service page.
+- Color palette:
+  - Background: #F9FAFB
+  - Primary: #00B8C4 (teal/cyan)
+  - Accent: #FF6F61 (coral)
+  - Text: #111827 (dark gray)
+- Use a modern sans-serif font like Inter or Poppins (via Google Fonts).
+- Use large, readable type and plenty of spacing.
+- Add obvious CTAs to “Request a Quote” or “Book a Flight” on key pages.
+
+====================================
+PAGE 1: HOME (index.html)
+====================================
+Purpose: Rank for “Tallahassee drone services”, “drone photography Tallahassee”, and similar. Act as a hub linking to all other pages.
+
+SEO:
+- <title>: “MIM Drones | Tallahassee Drone Services & Aerial Photography”
+- <meta description>: “MIM Drones provides professional drone photography, video, inspections, and mapping services in Tallahassee and North Florida. Real estate, construction, land, and business aerial media.”
+- H1: “Tallahassee Drone Services for Real Estate, Construction & Land”
+- Include JSON-LD LocalBusiness schema for a local service provider in Tallahassee (placeholder address, phone, etc.)
+
+Content sections:
+- Hero:
+  - Short intro.
+  - Main CTA button: “Request a Quote” (link to Contact page).
+- Short “What We Do” overview with internal links to each service detail page.
+- “Who We Serve” section: realtors, investors, builders, land owners, local businesses.
+- “Why Choose MIM Drones” section: bullet points (local, professional, fast delivery, etc.).
+- Teaser of recent blog posts (list 3 titles linking to blog posts).
+- Teaser section with a small grid linking to all main service detail pages with keyword-rich anchor text.
+
+====================================
+PAGE 2: SERVICES OVERVIEW (/services)
+====================================
+SEO:
+- <title>: “Drone Services in Tallahassee | MIM Drones”
+- <meta description>: “Explore all MIM Drones services in Tallahassee: real estate aerial photography, roof inspections, construction progress, land mapping, and business aerial media.”
+- H1: “Drone Services in Tallahassee & North Florida”
+
+Content:
+- Intro paragraph describing full service range.
+- Service cards, each with:
+  - H2 headline with keywords.
+  - Short paragraph.
+  - “Learn more” link to the corresponding service detail page.
+
+====================================
+SERVICE DETAIL PAGES
+====================================
+
+Each service page should have:
+- Specific SEO title, meta description, and H1.
+- 600–900 words of unique, high-quality content tailored to the Tallahassee market.
+- Internal links to:
+  - Home
+  - Services overview
+  - At least one related service
+  - Contact page
+- A CTA section at the bottom: “Ready to book a flight?” with a button to Contact.
+
+1) Real Estate Drone Photography & Video
+   URL: /services/drone-real-estate-photography-tallahassee
+   SEO:
+   - <title>: “Real Estate Drone Photography in Tallahassee | MIM Drones”
+   - <meta description>: “Aerial real estate photography and video in Tallahassee. Capture listings with drone photos, cinematic video tours, and neighborhood context for MLS and social media.”
+   - H1: “Real Estate Drone Photography & Video in Tallahassee”
+   Content ideas:
+   - Why aerial helps sell listings faster.
+   - Types of shots: front elevation, neighborhood context, lot lines, pool, acreage.
+   - Use cases: MLS, Zillow, social content, listing presentations.
+   - Tie-in to Tallahassee areas (Southwood, Killearn, Golden Eagle, etc.)
+
+2) Roof & Exterior Drone Inspections
+   URL: /services/drone-roof-inspection-tallahassee
+   SEO:
+   - <title>: “Drone Roof Inspection in Tallahassee | MIM Drones”
+   - <meta description>: “Drone roof and exterior inspections in Tallahassee for homeowners, realtors, and investors. High-resolution images without climbing on the roof.”
+   - H1: “Drone Roof & Exterior Inspections in Tallahassee”
+   Content:
+   - Safety benefits.
+   - Use for insurance, due diligence, investors.
+   - Typical deliverables (photo sets, labeled folders).
+
+3) Construction Site Progress & Documentation
+   URL: /services/drone-construction-progress-tallahassee
+   SEO:
+   - <title>: “Construction Drone Progress in Tallahassee | MIM Drones”
+   - <meta description>: “Track construction progress in Tallahassee with regular drone flights. Aerial documentation for builders, GCs, and owners.”
+   - H1: “Construction Site Drone Progress in Tallahassee”
+   Content:
+   - Benefits: remote stakeholders, visual milestones, marketing.
+   - Frequency options: weekly/monthly.
+   - Types of deliverables: photos, short videos.
+
+4) Land & Mapping Drone Services
+   URL: /services/drone-mapping-tallahassee
+   SEO:
+   - <title>: “Land & Mapping Drone Services in Tallahassee | MIM Drones”
+   - <meta description>: “Drone mapping and land overview services in Tallahassee and North Florida. Orthomosaic maps, land marketing visuals, and site overviews.”
+   - H1: “Land & Mapping Drone Services in Tallahassee”
+   Content:
+   - Use cases: land listings, acreage, planning, investor decks.
+   - Explain orthomosaic maps in simple terms.
+
+5) Business & Branding Aerials
+   URL: /services/drone-business-branding-tallahassee
+   SEO:
+   - <title>: “Business & Branding Drone Services in Tallahassee | MIM Drones”
+   - <meta description>: “Aerial media for Tallahassee businesses, venues, schools, and brands. Drone photos and video for websites, ads, and social media.”
+   - H1: “Drone Aerials for Tallahassee Businesses & Brands”
+   Content:
+   - Use cases: gyms, dealerships, churches, schools, event venues.
+   - Value for marketing & visibility.
+
+====================================
+BLOG INDEX (/blog)
+====================================
+SEO:
+- <title>: “MIM Drones Blog | Drone Tips & Aerial Insights for Tallahassee”
+- <meta description>: “Articles on drone photography, real estate marketing, inspections, and mapping in Tallahassee and North Florida.”
+- H1: “MIM Drones Blog”
+
+Content:
+- Intro paragraph describing what the blog covers.
+- List of blog posts with:
+  - Title
+  - Short excerpt
+  - “Read more” link to each blog post page.
+
+====================================
+BLOG POSTS (AT LEAST 3)
+====================================
+Create at least 3 blog posts targeting long-tail local keywords. Each should be 800–1200 words, with good headings and internal links.
+
+Examples:
+
+Post 1:
+URL: /blog/how-drone-photos-help-sell-homes-faster-in-tallahassee
+Title (H1): “How Drone Photos Help Sell Homes Faster in Tallahassee”
+Meta title: “How Drone Photos Help Sell Homes Faster in Tallahassee | MIM Drones”
+Meta description: “Learn how drone real estate photography can help Tallahassee agents attract more buyers, get more showings, and stand out in the local market.”
+Content:
+- Explain benefits for listings.
+- Include examples (suburbs, neighborhoods).
+- Internal links to:
+  - Real Estate service page
+  - Home
+  - Contact
+
+Post 2:
+URL: /blog/drone-roof-inspections-vs-traditional-inspections-tallahassee
+Title (H1): “Drone Roof Inspections vs. Traditional Inspections in Tallahassee”
+Meta title: “Drone Roof Inspections vs. Traditional Inspections in Tallahassee | MIM Drones”
+Meta description: “Compare drone roof inspections to traditional methods in Tallahassee. Learn when aerial inspections make sense for homeowners, realtors, and investors.”
+Content:
+- Pros and cons.
+- Safety, speed, imagery.
+- Internal links to roof inspection service and contact.
+
+Post 3:
+URL: /blog/guide-to-drone-construction-progress-photos-in-tallahassee
+Title (H1): “Guide to Drone Construction Progress Photos in Tallahassee”
+Meta title: “Guide to Drone Construction Progress Photos in Tallahassee | MIM Drones”
+Meta description: “A guide to using drone construction progress photos in Tallahassee. Learn how builders and owners can benefit from regular aerial documentation.”
+Content:
+- Explain workflow, what’s captured, why it matters.
+- Internal links to construction service page and contact.
+
+====================================
+CONTACT PAGE (/contact)
+====================================
+SEO:
+- <title>: “Contact MIM Drones | Tallahassee Drone Services”
+- <meta description>: “Contact MIM Drones for drone photography, video, inspections, and mapping in Tallahassee and North Florida.”
+- H1: “Contact MIM Drones”
+
+Content:
+- Short intro about contacting for quotes or questions.
+- Contact form fields:
+  - Name
+  - Email
+  - Phone
+  - Service interested in (dropdown)
+  - Project location (city/area)
+  - Message
+- Display contact info with schema-friendly markup and JSON-LD (as part of LocalBusiness / ContactPoint):
+  - Email: hello@mimdrones.com (placeholder)
+  - Phone: (XXX) XXX-XXXX (placeholder)
+  - Location: Tallahassee, FL
+
+====================================
+FOOTER
+====================================
+- Global footer on all pages:
+  - © [current year] MIM Drones. All rights reserved.
+  - “Based in Tallahassee, Florida”
+  - Footer links:
+    - Home
+    - Services
+    - Blog
+    - Contact
+  - Optional note: “Part of the MIM (Miami Interiors Media) family.”
+
+====================================
+GENERAL SEO & CODE QUALITY
+====================================
+- Use fast, lean code. No unnecessary libraries.
+- Ensure all images have descriptive alt text using Tallahassee + service keywords where natural.
+- Use internal links generously between related pages and blog posts.
+- Use canonical <link rel="canonical"> tags on all pages.
+- Implement Open Graph tags on main pages for better link sharing (og:title, og:description, og:url, og:image).
+- Check that each page has only ONE <h1>, with logical H2/H3 structure.
+- Make the site easy to expand with new blog posts by following a clear template.
+
+DELIVERABLE:
+Return a complete set of HTML, CSS, and JS files for this multi-page SEO-focused website, with all the content described above already written and wired up with internal links, meta tags, and JSON-LD.
