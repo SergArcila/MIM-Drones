@@ -14,7 +14,8 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { useToast } from "@/hooks/use-toast";
-import { Mail, Phone, MapPin, ArrowRight } from "lucide-react";
+import { Mail, Phone, ArrowRight } from "lucide-react";
+import { useMutation } from "@tanstack/react-query";
 
 const formSchema = z.object({
   name: z.string().min(2, "Name must be at least 2 characters"),
@@ -39,13 +40,41 @@ export default function Contact() {
     },
   });
 
+  const contactMutation = useMutation({
+    mutationFn: async (values: z.infer<typeof formSchema>) => {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(values),
+      });
+
+      if (!response.ok) {
+        const error = await response.json();
+        throw new Error(error.error || "Failed to submit contact form");
+      }
+
+      return response.json();
+    },
+    onSuccess: () => {
+      toast({
+        title: "Quote Request Sent!",
+        description: "We'll be in touch shortly to discuss your project.",
+      });
+      form.reset();
+    },
+    onError: (error: Error) => {
+      toast({
+        title: "Error",
+        description: error.message || "Failed to submit contact form. Please try again.",
+        variant: "destructive",
+      });
+    },
+  });
+
   function onSubmit(values: z.infer<typeof formSchema>) {
-    console.log(values);
-    toast({
-      title: "Quote Request Sent!",
-      description: "We'll be in touch shortly to discuss your project.",
-    });
-    form.reset();
+    contactMutation.mutate(values);
   }
 
   return (
@@ -198,8 +227,13 @@ export default function Contact() {
                   )}
                 />
 
-                <Button type="submit" className="w-full bg-primary hover:bg-primary/90 text-lg py-6 mt-2">
-                  Request Quote <ArrowRight className="ml-2 h-5 w-5" />
+                <Button 
+                  type="submit" 
+                  className="w-full bg-primary hover:bg-primary/90 text-lg py-6 mt-2"
+                  disabled={contactMutation.isPending}
+                >
+                  {contactMutation.isPending ? "Sending..." : "Request Quote"} 
+                  {!contactMutation.isPending && <ArrowRight className="ml-2 h-5 w-5" />}
                 </Button>
               </form>
             </Form>
