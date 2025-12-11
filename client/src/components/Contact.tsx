@@ -14,7 +14,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { useToast } from "@/hooks/use-toast";
-import { Mail, Phone, MapPin } from "lucide-react";
+import { Mail, Phone, MapPin, ArrowRight } from "lucide-react";
 
 const formSchema = z.object({
   name: z.string().min(2, "Name must be at least 2 characters"),
@@ -42,61 +42,60 @@ export default function Contact() {
   function onSubmit(values: z.infer<typeof formSchema>) {
     console.log(values);
     toast({
-      title: "Request Sent!",
-      description: "We'll be in touch shortly to confirm your booking details.",
+      title: "Quote Request Sent!",
+      description: "We'll be in touch shortly to discuss your project.",
     });
     form.reset();
   }
 
   return (
-    <section id="contact" className="py-20 bg-secondary/30">
+    <section id="contact" className="py-24 bg-slate-900 text-white">
       <div className="container mx-auto px-4 md:px-6">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 max-w-6xl mx-auto">
           
-          <div>
-            <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground mb-6">
-              Book a Flight
-            </h2>
-            <p className="text-lg text-muted-foreground mb-8">
-              Tell us about your property or project and we’ll follow up with a quote. We typically respond within one business day.
-            </p>
+          <div className="space-y-8">
+            <div>
+              <h2 className="text-3xl md:text-5xl font-heading font-bold mb-6">
+                Ready to Book a Flight?
+              </h2>
+              <p className="text-lg text-slate-300 leading-relaxed">
+                Whether it's a real estate listing, a construction site, or a large land parcel, MIM Drones is ready to capture it. Tell us about your project, and we'll scope the job and recommend the right aerial solution.
+              </p>
+            </div>
 
-            <div className="space-y-6">
-              <div className="flex items-center gap-4 p-4 bg-white rounded-lg shadow-sm border border-border">
-                <div className="bg-primary/10 p-3 rounded-full">
+            <div className="space-y-6 pt-4">
+              <div className="flex items-center gap-4">
+                <div className="bg-primary/20 p-4 rounded-full">
                   <Mail className="text-primary h-6 w-6" />
                 </div>
                 <div>
-                  <p className="text-sm text-muted-foreground font-medium">Email Us</p>
-                  <p className="text-foreground font-bold">hello@mimdrones.com</p>
+                  <p className="text-sm text-slate-400 font-medium uppercase tracking-wide">Email Us</p>
+                  <p className="text-white text-xl font-bold">hello@mimdrones.com</p>
                 </div>
               </div>
 
-              <div className="flex items-center gap-4 p-4 bg-white rounded-lg shadow-sm border border-border">
-                <div className="bg-primary/10 p-3 rounded-full">
+              <div className="flex items-center gap-4">
+                <div className="bg-primary/20 p-4 rounded-full">
                   <Phone className="text-primary h-6 w-6" />
                 </div>
                 <div>
-                  <p className="text-sm text-muted-foreground font-medium">Call Us</p>
-                  <p className="text-foreground font-bold">(850) 555-0123</p>
-                </div>
-              </div>
-
-              <div className="flex items-center gap-4 p-4 bg-white rounded-lg shadow-sm border border-border">
-                <div className="bg-primary/10 p-3 rounded-full">
-                  <MapPin className="text-primary h-6 w-6" />
-                </div>
-                <div>
-                  <p className="text-sm text-muted-foreground font-medium">Location</p>
-                  <p className="text-foreground font-bold">Tallahassee, FL</p>
+                  <p className="text-sm text-slate-400 font-medium uppercase tracking-wide">Call Us</p>
+                  <p className="text-white text-xl font-bold">(850) 555-0123</p>
                 </div>
               </div>
             </div>
+            
+            <div className="pt-8 border-t border-slate-800">
+               <p className="text-slate-400 text-sm">
+                 We typically respond within one business day.
+               </p>
+            </div>
           </div>
 
-          <div className="bg-white p-8 rounded-2xl shadow-lg border border-border">
+          <div className="bg-white text-foreground p-8 md:p-10 rounded-3xl shadow-2xl">
+            <h3 className="text-2xl font-bold mb-6">Get a Custom Quote</h3>
             <Form {...form}>
-              <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
+              <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-5">
                 <FormField
                   control={form.control}
                   name="name"
@@ -104,14 +103,14 @@ export default function Contact() {
                     <FormItem>
                       <FormLabel>Name</FormLabel>
                       <FormControl>
-                        <Input placeholder="Your full name" {...field} />
+                        <Input placeholder="Your full name" {...field} className="bg-secondary/30 border-border/50" />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
                   )}
                 />
 
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
                   <FormField
                     control={form.control}
                     name="email"
@@ -119,7 +118,7 @@ export default function Contact() {
                       <FormItem>
                         <FormLabel>Email</FormLabel>
                         <FormControl>
-                          <Input placeholder="name@example.com" {...field} />
+                          <Input placeholder="name@example.com" {...field} className="bg-secondary/30 border-border/50" />
                         </FormControl>
                         <FormMessage />
                       </FormItem>
@@ -132,7 +131,7 @@ export default function Contact() {
                       <FormItem>
                         <FormLabel>Phone</FormLabel>
                         <FormControl>
-                          <Input placeholder="(850) 555-0123" {...field} />
+                          <Input placeholder="(850) 555-0123" {...field} className="bg-secondary/30 border-border/50" />
                         </FormControl>
                         <FormMessage />
                       </FormItem>
@@ -140,7 +139,7 @@ export default function Contact() {
                   />
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
                   <FormField
                     control={form.control}
                     name="serviceType"
@@ -149,12 +148,12 @@ export default function Contact() {
                         <FormLabel>Service Type</FormLabel>
                         <Select onValueChange={field.onChange} defaultValue={field.value}>
                           <FormControl>
-                            <SelectTrigger>
-                              <SelectValue placeholder="Select a service" />
+                            <SelectTrigger className="bg-secondary/30 border-border/50">
+                              <SelectValue placeholder="Select service" />
                             </SelectTrigger>
                           </FormControl>
                           <SelectContent>
-                            <SelectItem value="residential">Residential Real Estate</SelectItem>
+                            <SelectItem value="residential">Real Estate</SelectItem>
                             <SelectItem value="inspection">Roof & Inspection</SelectItem>
                             <SelectItem value="construction">Construction Progress</SelectItem>
                             <SelectItem value="mapping">Land & Mapping</SelectItem>
@@ -173,7 +172,7 @@ export default function Contact() {
                       <FormItem>
                         <FormLabel>Project Location</FormLabel>
                         <FormControl>
-                          <Input placeholder="City or Address" {...field} />
+                          <Input placeholder="City or Address" {...field} className="bg-secondary/30 border-border/50" />
                         </FormControl>
                         <FormMessage />
                       </FormItem>
@@ -186,11 +185,11 @@ export default function Contact() {
                   name="message"
                   render={({ field }) => (
                     <FormItem>
-                      <FormLabel>Details (Optional)</FormLabel>
+                      <FormLabel>Details</FormLabel>
                       <FormControl>
                         <Textarea 
-                          placeholder="Tell us more about what you need..." 
-                          className="min-h-[100px]"
+                          placeholder="Tell us a bit more about the project..." 
+                          className="min-h-[100px] bg-secondary/30 border-border/50"
                           {...field} 
                         />
                       </FormControl>
@@ -199,8 +198,8 @@ export default function Contact() {
                   )}
                 />
 
-                <Button type="submit" className="w-full bg-primary hover:bg-primary/90 text-lg py-6">
-                  Send Request
+                <Button type="submit" className="w-full bg-primary hover:bg-primary/90 text-lg py-6 mt-2">
+                  Request Quote <ArrowRight className="ml-2 h-5 w-5" />
                 </Button>
               </form>
             </Form>

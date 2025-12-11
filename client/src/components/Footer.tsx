@@ -4,39 +4,38 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="bg-slate-900 text-slate-300 py-12 border-t border-slate-800">
+    <footer className="bg-slate-950 text-slate-400 py-16 border-t border-slate-900">
       <div className="container mx-auto px-4 md:px-6">
-        <div className="flex flex-col md:flex-row justify-between items-center mb-8">
-          <div className="flex items-center gap-2 mb-4 md:mb-0">
-            <Bot className="h-6 w-6 text-primary" />
-            <span className="text-xl font-heading font-bold text-white tracking-tight">
-              MIM Drones
-            </span>
+        <div className="flex flex-col md:flex-row justify-between items-start md:items-center mb-12 gap-8">
+          <div>
+            <div className="flex items-center gap-2 mb-4">
+              <Bot className="h-6 w-6 text-primary" />
+              <span className="text-2xl font-heading font-bold text-white tracking-tight">
+                MIM Drones
+              </span>
+            </div>
+            <p className="text-sm max-w-xs">
+              Professional aerial cinematography and technical drone services for North Florida.
+            </p>
           </div>
           
-          <div className="flex flex-wrap gap-6 text-sm justify-center">
-            <a href="#home" className="hover:text-primary transition-colors">Home</a>
-            <a href="#services" className="hover:text-primary transition-colors">Services</a>
-            <a href="#pricing" className="hover:text-primary transition-colors">Pricing</a>
-            <a href="#portfolio" className="hover:text-primary transition-colors">Portfolio</a>
-            <a href="#contact" className="hover:text-primary transition-colors">Contact</a>
+          <div className="flex flex-wrap gap-x-8 gap-y-4 text-sm font-medium">
+            <a href="#about" className="text-white hover:text-primary transition-colors">About</a>
+            <a href="#services" className="text-white hover:text-primary transition-colors">Services</a>
+            <a href="#portfolio" className="text-white hover:text-primary transition-colors">Our Work</a>
+            <a href="#contact" className="text-white hover:text-primary transition-colors">Contact</a>
           </div>
         </div>
         
-        <div className="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-slate-500">
+        <div className="border-t border-slate-900 pt-8 flex flex-col md:flex-row justify-between items-center text-sm">
           <div className="mb-4 md:mb-0 text-center md:text-left">
             <p>&copy; {currentYear} MIM Drones. All rights reserved.</p>
-            <p>Based in Tallahassee, FL</p>
+            <p className="mt-1">Based in Tallahassee, Florida</p>
           </div>
           
-          <div className="flex gap-6">
-            <span className="cursor-pointer hover:text-slate-300">Privacy Policy</span>
-            <span className="cursor-pointer hover:text-slate-300">Terms of Service</span>
+          <div className="text-center md:text-right text-xs text-slate-600">
+             Part of the MIM (Miami Interiors Media) family.
           </div>
-        </div>
-        
-        <div className="mt-8 text-center text-xs text-slate-600">
-          Part of the MIM (Miami Interiors Media) family.
         </div>
       </div>
     </footer>

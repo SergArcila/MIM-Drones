@@ -1,0 +1,264 @@
+You are an expert web designer and front-end developer.
+
+Build a modern, premium, single-page marketing website for:
+
+Brand: MIM Drones
+Domain: mimdrones.com
+Location: Tallahassee, Florida
+Tagline: Aerial Media, Inspections & Mapping for Real Estate, Construction & Land.
+
+Overall goals:
+- Look and feel like a high-end aerial cinematography and drone services studio.
+- Structure similar to modern drone agencies: hero, featured work, about, services, industries, clients, certifications/gear, testimonials, contact CTA.
+- NO PRICING anywhere on the site. No dollar signs, no “starting at $X,” nothing. All sales should funnel into “Get a quote” / “Book a flight.”
+- Target audience: realtors, investors, builders, land owners, and business owners in Tallahassee + North Florida.
+
+Tech requirements:
+- Use clean HTML5, CSS3, and light vanilla JavaScript.
+- Fully responsive (mobile-first), with a clean, minimal layout.
+- Sticky navigation with smooth scrolling to sections.
+- Use a modern, airy aesthetic with lots of white space and large visuals.
+- Color palette:
+  - Primary: #00B8C4 (teal / cyan)
+  - Accent: #FF6F61 (coral)
+  - Dark text: #111827
+  - Light background: #F9FAFB
+- Use a Google Font like “Poppins” or “Inter.”
+
+Page structure (single page):
+
+=====================
+1) Header & Navigation
+=====================
+- Left: logo text “MIM Drones”
+- Right: navigation links with smooth scroll:
+  - About
+  - Services
+  - Industries
+  - Our Work
+  - Gear
+  - Testimonials
+  - Contact
+- Include a primary button in the nav on desktop: “Get a Quote”
+- On mobile, use a hamburger menu that opens a full-screen or slide-out menu.
+
+=============
+2) Hero Section
+=============
+- Full-width hero with a background image placeholder: drone flying over houses / land / construction.
+- Dark overlay gradient to make text readable.
+- Main headline:
+  “Elevate Your Perspective with Aerial Drone Services in Tallahassee”
+- Subheadline:
+  “Professional aerial photography, video, inspections, and mapping for real estate, construction, land, and businesses across Tallahassee and North Florida.”
+- Primary CTA button: “Get a Free Quote”
+- Secondary CTA button: “View Our Work”
+- Small line of trust-building text:
+  “Based in Tallahassee, FL • Serving Leon County and North Florida”
+- Include a subtle scroll indicator (e.g., “Scroll to explore ↓”).
+
+======================
+3) Featured Work / Highlights
+======================
+Section title: “Featured Work”
+Subtitle: “A glimpse at recent flights and projects.”
+
+- A grid (2–3 cards on desktop, 1 on mobile) showcasing sample projects.
+- Each card should have:
+  - A large image placeholder.
+  - Location / project type.
+  - Short descriptive text.
+
+Example project cards (use as content placeholders):
+
+1. “Residential Estate – Golden Eagle, Tallahassee”
+   Text: “High-impact aerial photos and cinematic motion shots showcasing a golf course community listing from every angle.”
+
+2. “Construction Progress – Southwood Development”
+   Text: “Regular drone flights capturing site progression, helping builders and owners track milestones visually.”
+
+3. “Land & Mapping – North Florida Acreage”
+   Text: “Aerial overview and mapping of a multi-acre parcel, highlighting access roads, tree coverage, and nearby features.”
+
+Include a button under the grid: “View More Work” (scrolls to the Our Work section further down).
+
+=============
+4) About Section
+=============
+Section title: “About MIM Drones”
+
+Content:
+- 1–2 paragraphs explaining:
+  - MIM Drones is a Tallahassee-based drone services company.
+  - Specializes in real estate, construction, land, and local businesses.
+  - Focus on cinematic visuals *and* practical aerial data (inspections, mapping).
+  - Emphasis on professionalism, safety, and fast turnaround.
+
+Example copy (rephrase in your own words, but keep the meaning):
+“MIM Drones helps realtors, investors, builders, and brands see their projects from a new angle. From clean listing photos and dynamic reels to roof inspections, construction tracking, and land overview maps, we deliver visuals and data you can actually use.”
+
+Add a small list of key points, like:
+- FAA Part 107 certified (placeholder text)
+- Fully insured (placeholder text)
+- Fast delivery on most shoots
+- Clear communication and simple onboarding
+
+=================
+5) Highlighted Services
+=================
+Section title: “What We Do”
+Subtitle: “Aerial visuals and data that work for your listings, projects, and brand.”
+
+Show 3–4 “highlighted” service cards in a row (on desktop), each with icon, title, and short paragraph. NO pricing.
+
+Highlight these core services:
+
+A) Real Estate Aerial Media
+- Short description:
+  “Standout listing photos and cinematic drone video for MLS, Zillow, and social media. Show off location, lot lines, and neighborhood context in a way ground photos never can.”
+
+B) Roof & Exterior Inspections
+- Short description:
+  “High-resolution roof and exterior imagery for homeowners, realtors, investors, and insurance documentation. Clear photos labeled and organized so your team can review conditions without climbing a ladder.”
+
+C) Construction Site Progress
+- Short description:
+  “Consistent aerial documentation of your job site. Regular flights with repeatable angles to help you monitor progress, wow owners, and keep stakeholders in the loop.”
+
+D) Land & Mapping
+- Short description:
+  “Orthomosaic maps and site overviews for land listings, planning, and investor decks. Visualize roads, tree lines, water features, and more from above.”
+
+Each card should have a subtle hover effect and clean layout.
+
+========================
+6) Additional Services / Industries
+========================
+Section title: “Industries & Use Cases”
+
+Use a multi-column layout or numbered blocks to represent more specific services or industries, similar in vibe to a “More services / 01, 02, 03…” layout.
+
+Create at least 5–6 blocks:
+
+01. Residential & Commercial Real Estate
+    “Aerial photos, video, and reels to help properties stand out.”
+
+02. Builders & Construction
+    “Progress documentation, site overview imagery, and mapping for your projects.”
+
+03. Land, Farms & Acreage
+    “Wide-area coverage, mapping, and content for land listings and agricultural properties.”
+
+04. Local Businesses & Venues
+    “Aerial visuals for gyms, dealerships, churches, schools, event venues, and more.”
+
+05. Marketing & Productions
+    “Drone footage to integrate into brand videos, campaigns, and creative projects.”
+
+06. Consulting & Custom Projects
+    “Support for permitting, flight planning, and specialized aerial needs.”
+
+Each block: small heading, short descriptive paragraph.
+
+================
+7) Our Work (Gallery)
+================
+Section title: “Our Work”
+
+- A larger gallery section showing 6–8 image thumbnails in a responsive grid.
+- Each item:
+  - Image placeholder
+  - Short label like “Residential Listing,” “Construction Site,” “Land Mapping,” “Business Aerials.”
+- Clicking an item can either open a lightbox or just show hover effects; keep logic simple.
+
+=================
+8) Certifications & Gear
+=================
+Section title: “Certifications & Gear”
+Subtitle: “Built on safe operations and professional tools.”
+
+Two columns layout:
+
+Left column: certifications / trust items (simple icon + text list):
+- FAA Part 107 Remote Pilot (placeholder)
+- Liability insurance (placeholder)
+- Airspace planning and authorization workflow
+- Safety-first flight procedures
+
+Right column: gear list:
+- “4K and 5.4K drones with 3-axis gimbals”
+- “Drones with high dynamic range cameras for sunrise/sunset flights”
+- “Backup drone for redundancy”
+- “Ground cameras for complementary shots (optional)”
+
+These can be generic and written as bullet points; avoid brand/model specifics if unsure.
+
+================
+9) Testimonials
+================
+Section title: “What Our Clients Say”
+Subtitle: “Real feedback from real projects.”
+
+Include 2–3 testimonial cards with:
+- Quote
+- Name
+- Role / Company
+- (Optional) location
+
+Use placeholder testimonials that sound relevant, e.g.:
+
+1)
+“Working with MIM Drones made our listing stand out instantly. The aerial photos and reel helped us attract more showings in the first week.”
+— [Name Placeholder], Realtor
+
+2)
+“MIM Drones has been a huge asset for our construction updates. The regular progress flights make it easy to keep owners in the loop.”
+— [Name Placeholder], Builder
+
+3)
+“The drone footage gave us exactly what we needed for our marketing video. Professional, easy to work with, and quick turnaround.”
+— [Name Placeholder], Business Owner
+
+============= 
+10) Contact / Get a Quote
+=============
+Section title: “Ready to Book a Flight?”
+Subtitle: “Tell us about your property or project and we’ll follow up with a custom quote.”
+
+Layout:
+- Left side: short persuasive paragraph describing:
+  - Real estate, construction, land, or business?
+  - MIM Drones can scope the job and recommend the right aerial solution.
+- Right side: contact form with fields:
+  - Name (required)
+  - Email (required)
+  - Phone (required)
+  - Service Type (dropdown: Real Estate, Roof/Inspection, Construction Progress, Land/Mapping, Business/Branding, Other)
+  - Project Location (city/area)
+  - Message / Details (textarea)
+- Note under form: “We typically respond within one business day.”
+
+Below the form, include direct contact details (placeholder):
+- Email: hello@mimdrones.com
+- Phone: (XXX) XXX-XXXX
+
+============
+11) Footer
+============
+- Include:
+  - “© [current year] MIM Drones. All rights reserved.”
+  - “Based in Tallahassee, Florida”
+  - Simple footer nav links: About • Services • Our Work • Contact
+  - Small note: “Part of the MIM (Miami Interiors Media) family.”
+
+===============
+Design & UX Details
+===============
+- Use subtle scroll animations (fade-up or slide-in) for sections.
+- Use consistent rounded buttons, with clear hover states.
+- Keep text easy to read (good contrast, adequate line height).
+- Implement smooth scrolling for navigation anchor links.
+- Ensure mobile layout is clean: stacked sections, full-width buttons, easy-to-tap elements.
+
+Deliverable:
+Return fully functional HTML, CSS, and JavaScript for this single-page website so I can run it directly on Replit and deploy it to mimdrones.com. Remember: DO NOT include any prices or dollar amounts anywhere on the site.
