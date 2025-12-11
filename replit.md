@@ -38,8 +38,10 @@ Preferred communication style: Simple, everyday language.
 ```
 client/           # React frontend
   src/
-    components/   # UI components (Hero, Services, Contact, etc.)
-    pages/        # Route pages (Home, ServicesPage)
+    components/   # UI components (Hero, Services, Contact, SEO, etc.)
+    pages/        # Route pages
+      services/   # Individual service detail pages (5 pages)
+      blog/       # Blog index and article pages (3 articles)
     hooks/        # Custom React hooks
     lib/          # Utilities and query client
 server/           # Express backend
@@ -50,6 +52,13 @@ server/           # Express backend
 shared/           # Shared code between client/server
   schema.ts       # Drizzle database schema
 ```
+
+### SEO Architecture
+- **SEO Component**: Reusable component for meta tags, canonical URLs
+- **JSON-LD Schemas**: LocalBusiness (site-wide) and Service (per-service page)
+- **Breadcrumbs**: All service and blog pages include structured breadcrumbs
+- **Internal Linking**: Service links grid, blog teasers, footer links
+- **Canonical Domain**: https://mimdrones.com (verify before production)
 
 ### Key Design Decisions
 
