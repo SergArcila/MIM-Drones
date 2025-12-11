@@ -3,6 +3,7 @@ import { createServer, type Server } from "http";
 import { storage } from "./storage";
 import { insertContactSubmissionSchema } from "@shared/schema";
 import { fromZodError } from "zod-validation-error";
+import { sendContactNotificationEmail } from "./gmail";
 
 export async function registerRoutes(
   httpServer: Server,
@@ -22,7 +23,17 @@ export async function registerRoutes(
         });
       }
 
+      // Save to database
       const submission = await storage.createContactSubmission(validation.data);
+      
+      // Send email notification (don't block on failure)
+      try {
+        await sendContactNotificationEmail(validation.data);
+        console.log("Email notification sent for submission:", submission.id);
+      } catch (emailError) {
+        console.error("Failed to send email notification:", emailError);
+        // Continue even if email fails - submission is already saved
+      }
       
       return res.status(201).json({ 
         success: true,
