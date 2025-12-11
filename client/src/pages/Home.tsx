@@ -3,7 +3,7 @@ import Hero from "@/components/Hero";
 import FeaturedWork from "@/components/FeaturedWork";
 import About from "@/components/About";
 import Services from "@/components/Services";
-import Industries from "@/components/Industries";
+import Pricing from "@/components/Pricing";
 import Portfolio from "@/components/Portfolio";
 import Certifications from "@/components/Certifications";
 import Testimonials from "@/components/Testimonials";
@@ -18,7 +18,7 @@ export default function Home() {
       <FeaturedWork />
       <About />
       <Services />
-      <Industries />
+      <Pricing />
       <Portfolio />
       <Certifications />
       <Testimonials />
