@@ -70,7 +70,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <p className="text-sm text-slate-400 font-medium uppercase tracking-wide">Email Us</p>
-                  <p className="text-white text-xl font-bold">hello@mimdrones.com</p>
+                  <p className="text-white text-xl font-bold">Miamiinteriorsmedia@gmail.com</p>
                 </div>
               </div>
 
@@ -80,7 +80,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <p className="text-sm text-slate-400 font-medium uppercase tracking-wide">Call Us</p>
-                  <p className="text-white text-xl font-bold">(850) 555-0123</p>
+                  <p className="text-white text-xl font-bold">7862039240</p>
                 </div>
               </div>
             </div>
@@ -131,7 +131,7 @@ export default function Contact() {
                       <FormItem>
                         <FormLabel>Phone</FormLabel>
                         <FormControl>
-                          <Input placeholder="(850) 555-0123" {...field} className="bg-secondary/30 border-border/50" />
+                          <Input placeholder="7862039240" {...field} className="bg-secondary/30 border-border/50" />
                         </FormControl>
                         <FormMessage />
                       </FormItem>

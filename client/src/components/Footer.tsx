@@ -1,4 +1,4 @@
-import { Bot } from "lucide-react";
+import { Drone } from "lucide-react";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -9,7 +9,7 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row justify-between items-start md:items-center mb-12 gap-8">
           <div>
             <div className="flex items-center gap-2 mb-4">
-              <Bot className="h-6 w-6 text-primary" />
+              <Drone className="h-6 w-6 text-primary" />
               <span className="text-2xl font-heading font-bold text-white tracking-tight">
                 MIM Drones
               </span>

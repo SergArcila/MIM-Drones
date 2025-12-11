@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link, useLocation } from "wouter";
-import { Menu, X, Bot } from "lucide-react";
+import { Menu, X, Drone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
@@ -89,7 +89,7 @@ export default function Navbar() {
           className="flex items-center gap-2 cursor-pointer group" 
           onClick={() => handleNavClick("home", "/")}
         >
-          <Bot className={cn("h-8 w-8 transition-colors", logoColorClass)} />
+          <Drone className={cn("h-8 w-8 transition-colors", logoColorClass)} />
           <span className={cn(
             "text-xl font-heading font-bold tracking-tight transition-colors",
             isHomePage && !isScrolled ? "text-white" : "text-foreground"
